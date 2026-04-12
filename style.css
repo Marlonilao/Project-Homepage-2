@@ -125,3 +125,49 @@ img {
   font-size: 1.2em;
   line-height: 1.5;
 }
+
+footer {
+  background-color: #e9ecef;
+}
+
+.contact-us-container h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2em;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+.contact-us-container > p {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.2em;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 1em;
+}
+
+.contact-details-container {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.footer-icons {
+  justify-content: center;
+}
+
+.footer-img-container {
+  margin-top: 20px;
+}
+
+.credits p {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 0.8em;
+  opacity: 0.8;
+  line-height: 1.5;
+  text-align: center;
+  margin-top: 20px;
+}
