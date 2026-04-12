@@ -28,6 +28,13 @@ header > div:first-child {
   background: linear-gradient(170deg, #e9ecef 0%, #e9ecef 40%, transparent 40%);
 }
 
+.heroes-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 .hero-title-heading {
   position: absolute;
   bottom: 8px;
@@ -182,10 +189,14 @@ footer {
   margin-top: 20px;
 }
 
-@media (min-width: 800px) {
+@media (min-width: 870px) {
   /* header {
     position: relative;
   } */
+
+  header {
+    margin-bottom: 50px;
+  }
   .header-container {
     position: relative; /* 👈 change this from header to header-container */
   }
@@ -237,5 +248,41 @@ footer {
   header .icon-container {
     display: flex;
     justify-content: flex-end;
+  }
+
+  .heroes-heading {
+    position: absolute;
+    top: -30px;
+    left: 40px;
+  }
+
+  .heroes-container {
+    position: relative;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .hero-card {
+    width: 400px;
+    height: 650px;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .contact-us-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .container p {
+    text-align: left;
   }
 }
