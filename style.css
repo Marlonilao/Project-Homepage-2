@@ -81,3 +81,46 @@ img {
   line-height: 1.5;
   text-align: center;
 }
+
+.heroes-heading {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2em;
+  margin-bottom: 0.5em;
+}
+
+.hero-img-container {
+  width: 400px;
+  height: 400px;
+  margin: 0 auto;
+}
+
+.hero-card {
+  width: 400px;
+  border: 1px solid rgba(255, 255, 255, 0.12); /* subtle light border */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.hero-title h3 {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 2em;
+}
+
+.hero-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text-container {
+  padding: 0 8px; /* left and right padding  */
+}
+
+.hero-description {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.2em;
+  line-height: 1.5;
+}
